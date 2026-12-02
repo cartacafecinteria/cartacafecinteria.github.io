@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Carta · Café Cintería</title>
+  <meta name="description" content="Carta de Café Cintería, Écija. Menu in English available.">
+  <meta name="theme-color" content="#F5F0E8">
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml" sizes="any">
+  <link rel="icon" href="assets/favicon-48.png?v=2" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <!-- Vista previa al compartir (WhatsApp, Facebook…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Café Cintería">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://danielcastromartin97-creator.github.io/carta-cafe-cinteria/">
+  <meta property="og:image" content="https://danielcastromartin97-creator.github.io/carta-cafe-cinteria/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Carta · Café Cintería">
+  <meta property="og:description" content="Carta de Café Cintería, Écija. Menu in English available.">
+  <link rel="preload" href="assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/latte-art.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="carta-page">
+
+  <header class="topbar">
+    <a href="./" class="wordmark brand" aria-label="Café Cintería"><img class="brand-mark" src="assets/emblema.png" alt="" width="65" height="96">Cintería</a>
+    <span class="topbar-label" data-t="menuTitle">Nuestra carta</span>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
+
+  <main id="carta-main">
+    <section class="cat-hero" id="cat-hero">
+      <img id="cat-hero-img" src="assets/latte-art.jpg" alt="">
+      <div class="cat-hero-text">
+        <p class="today-pill light"><span class="dot"></span><span id="today"></span></p>
+        <h1 id="cat-title"></h1>
+      </div>
+    </section>
+
+    <nav class="jump" id="jump" aria-label="Secciones" data-ta="aria-label:navSections"></nav>
+
+    <div id="menu-content" class="menu-content"></div>
+
+    <section class="carta-foot">
+      <img class="foot-logo" src="assets/logo.jpg" alt="Cintería · Specialty Coffee · 2021" width="310" height="330" loading="lazy">
+      <p class="muted">C/ Cintería, 11-A · Écija</p>
+      <p class="muted">657 41 40 84</p>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Categorías" data-ta="aria-label:navCats"></nav>
+
+  <button type="button" class="to-top" id="to-top" aria-label="Subir" data-ta="aria-label:toTop"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+  <script src="data.js"></script>
+  <script src="carta.js"></script>
+</body>
+</html>
